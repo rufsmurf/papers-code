@@ -1,0 +1,51 @@
+ZTF detections 6
+decline in i: 0.112 +/- 0.013 mag per day
+expected i on 24 Dec (0h UT): 19.19
+expected i on 28 Dec (0h UT): 19.64
+expected i on 31 Dec (0h UT): 19.97
+c - i on 17 Dec: -0.45 +/- 0.08
+pre Dec 10 means, dates, median, MAD scale, below -5 1089 1010 0.2573701450631727 1.0522151350545033 0
+first, brightest, band, AB, significance 2017-03-30 2017-03-30 o 17.73 11.762
+first, brightest, band, AB, significance 2018-03-19 2018-03-19 o 17.82 8.62
+first, brightest, band, AB, significance 2020-03-21 2020-03-21 c 18.43 18.625
+first, brightest, band, AB, significance 2021-10-03 2021-10-03 o 18.24 18.233
+first, brightest, band, AB, significance 2022-11-01 2022-11-01 c 17.99 35.592
+first, brightest, band, AB, significance 2023-12-16 2023-12-16 o 18.69 8.017
+first, brightest, band, AB, significance 2026-12-11 2026-12-13 o 17.95 16.321
+7 outbursts, calendar gaps [354, 733, 561, 394, 410, 1091]
+2021 Oct 14 minus 10 g 1.340 +/- 0.117
+2021 Oct 14 minus 10 r 1.280 +/- 0.103
+2021 g-r -0.240 +/- 0.064
+i amplitude 4.778 +/- 0.305
+ATLAS 2026-12-11 o 19.23 0.11
+ATLAS 2026-12-13 o 17.95 0.06
+ATLAS 2026-12-15 o 17.99 0.07
+ATLAS 2026-12-17 c 17.98 0.08
+ATLAS 2026-12-19 o 18.64 0.07
+ATLAS 2026-12-19 o 18.43 0.09
+ATLAS 2026-12-21 o 18.70 0.12
+ATLAS 2026-12-21 o 18.37 0.13
+ZTF 2021-10-10 r 18.63 0.05
+ZTF 2021-10-10 g 18.39 0.04
+ZTF 2021-10-14 g 19.73 0.11
+ZTF 2021-10-14 r 19.91 0.09
+ZTF 2021-10-16 g not detected 
+ZTF 2021-10-31 r not detected 
+ZTF 2023-12-12 g not detected 
+ZTF 2023-12-17 r 19.61 0.11
+ZTF 2023-12-17 g 19.72 0.18
+DECam 2023-01-23 r 22.77 0.10
+DECam 2024-01-20 i 22.80 0.30
+ATLAS 01 o 61383.499771 4 20.60 +/- 7.51 uJy limit 19.81
+ATLAS 01 o 61385.431253 4 73.73 +/- 7.54 uJy AB 19.23
+ATLAS 03 o 61385.899607 3 127.72 +/- 28.73 uJy AB 18.63
+ATLAS 03 o 61387.904998 4 239.73 +/- 13.97 uJy AB 17.95
+ATLAS 01 o 61389.533341 3 241.58 +/- 28.41 uJy AB 17.94
+ATLAS 03 o 61389.969058 4 213.44 +/- 11.60 uJy AB 18.08
+ATLAS 04 c 61391.218755 4 233.92 +/- 16.20 uJy AB 17.98
+ATLAS 04 o 61393.149359 8 127.61 +/- 12.96 uJy AB 18.64
+ATLAS 01 o 61393.397303 4 126.95 +/- 10.76 uJy AB 18.64
+ATLAS 03 o 61393.956648 5 154.14 +/- 12.69 uJy AB 18.43
+ATLAS 01 o 61395.459317 4 120.00 +/- 12.72 uJy AB 18.7
+ATLAS 03 o 61395.898149 4 163.15 +/- 18.84 uJy AB 18.37
+ATLAS 04 o 61397.209946 4 55.46 +/- 21.08 uJy limit 18.71

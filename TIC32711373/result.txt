@@ -1,0 +1,55 @@
+S9 r=1.3               mid 2458557.819 +- 0.007  total 7.39 +- 0.03 d  flat 4.57 +- 0.03 d  depth 22.6 +- 0.1 %
+S89 r=0.9              mid 2460727.313 +- 0.004  total 7.37 +- 0.02 d  flat 4.42 +- 0.03 d  depth 21.6 +- 0.2 %
+S111 r=0.9             mid 2461381.339 +- 0.007  total 3.76 +- 0.09 d  flat 1.89 +- 0.11 d  depth 6.9 +- 0.1 %
+S89 r=1.4              mid 2460727.320 +- 0.007  total 7.44 +- 0.03 d  flat 4.38 +- 0.04 d  depth 21.2 +- 0.2 %
+S111 r=1.4             mid 2461381.339 +- 0.010  total 3.75 +- 0.08 d  flat 1.89 +- 0.11 d  depth 6.6 +- 0.1 %
+S89 r=1.9              mid 2460727.338 +- 0.013  total 7.56 +- 0.06 d  flat 4.32 +- 0.04 d  depth 20.4 +- 0.2 %
+S111 r=1.9             mid 2461381.347 +- 0.006  total 3.49 +- 0.08 d  flat 2.09 +- 0.06 d  depth 5.1 +- 0.1 %
+P = 433.9009 d; S89 spread gives 433.8988 to 433.9038
+ATLAS period search 100-1500 d at fixed TESS epoch and eclipse shape, best periods (improvement): 433.88 (738), 1301.63 (441), 867.81 (413), 650.91 (299)
+ATLAS fine period 433.900, bootstrap 68%: 433.892 to 433.908
+ATLAS inside core: 12 groups, mean flux 0.795
+ASAS-SN period search 100-1500 d at fixed TESS epoch and eclipse shape, best periods (improvement): 433.88 (713), 867.81 (445), 216.97 (396), 542.49 (315)
+ASAS-SN fine period 433.912, bootstrap 68%: 433.879 to 433.920
+ASAS-SN inside core: 24 groups, mean flux 0.717
+ 4 cycles, 542.38 d: 8 of 25 ground-based measurements within 2 d of mid-eclipse are above 92%
+ 5 cycles, 433.90 d: 0 of 36 ground-based measurements within 2 d of mid-eclipse are above 92%
+ 6 cycles, 361.58 d: 63 of 81 ground-based measurements within 2 d of mid-eclipse are above 92%
+10 cycles, 216.95 d: 29 of 66 ground-based measurements within 2 d of mid-eclipse are above 92%
+ASAS-SN g inside core: 17 groups, mean flux 0.703
+ASAS-SN V inside core: 7 groups, mean flux 0.751
+Primary: BJD 2460727.323 + 433.9009 E
+  primary   E=2  2461595.125  range 2461595.096 to 2461595.186
+  secondary E=1  2461815.243  range 2461815.222 to 2461815.264
+  primary   E=3  2462029.026  range 2462028.992 to 2462029.096
+  secondary E=2  2462249.144  range 2462249.120 to 2462249.173
+  primary   E=4  2462462.927  range 2462462.887 to 2462463.006
+secondary offset 220.118 d, phase 0.5073
+central, edge-on eclipses: first-order timing estimate e cos w ~ 0.0115, duration estimate |e sin w| ~ 0.324 to 0.369
+Gaia G  target    2 transits in eclipse, loss 22.6 +- 0.1 %
+Gaia G  neighbour 2 transits in eclipse, loss -0.1 +- 0.2 %
+Gaia G  both together: loss 20.5 %
+Gaia BP target    2 transits in eclipse, loss 27.7 +- 0.3 %
+Gaia BP neighbour 2 transits in eclipse, loss -27.2 +- 1.2 %
+Gaia BP both together: loss 21.4 %
+Gaia RP target    2 transits in eclipse, loss 19.1 +- 0.2 %
+Gaia RP neighbour 2 transits in eclipse, loss -2.7 +- 0.8 %
+Gaia RP both together: loss 17.5 %
+34 velocities, 433.9 d: sine coefficient 16.8 +- 3.6 km/s
+34 velocities, 867.8 d: sine coefficient -4.0 +- 4.3 km/s
+valid only, 433.9 d: sine coefficient 18.8 +- 5.1 km/s
+valid only, 867.8 d: sine coefficient -4.7 +- 6.0 km/s
+BJD 2461595.125238 UTC 2027-07-08T15:01:27.819 solar angle 74.44 deg
+BJD 2461815.242948 UTC 2028-02-13T17:44:16.950 solar angle 122.54 deg
+BJD 2462029.026183 UTC 2028-09-14T12:41:30.557 solar angle 53.72 deg
+BJD 2462249.143894 UTC 2029-04-22T15:22:27.776 solar angle 115.49 deg
+BJD 2462462.927129 UTC 2029-11-22T10:15:29.839 solar angle 78.90 deg
+contacts assuming published disc durations
+BJD 2461591.275238 UTC 2027-07-04T18:37:10.374 solar angle 76.47 deg
+BJD 2461592.975238 UTC 2027-07-06T11:25:18.143 solar angle 75.57 deg
+BJD 2461597.275238 UTC 2027-07-10T18:37:37.314 solar angle 73.32 deg
+BJD 2461598.975238 UTC 2027-07-12T11:25:44.688 solar angle 72.45 deg
+DR3 distance kpc, error 4.405286343612334 0.3687244076151293
+absolute G before extinction, error 1.180129285965613 0.18175319727228598
+first-order eccentricity range [0.32459708 0.36896277]
+secondary delay from halfway (days) 3.1672373202629274
